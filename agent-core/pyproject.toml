@@ -14,7 +14,7 @@ dependencies = [
 
 [project.optional-dependencies]
 cdk = [
-    "aws-cdk-lib>=2.220.0",
+    "aws-cdk-lib>=2.253.0",
     "constructs",
 ]
 dev = [
